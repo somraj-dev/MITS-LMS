@@ -8,7 +8,7 @@ function SectionCard({ title, subtitle, action, children, className = '' }) {
     >
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-5 py-3.5">
         <div className="min-w-0">
-          <h2 className="text-[17px] font-semibold tracking-tight text-text">
+          <h2 className="text-lg font-semibold tracking-tight text-text">
             {title}
           </h2>
           {subtitle && (

@@ -33,14 +33,15 @@ function HomePage() {
 
           <div className="flex shrink-0 items-center gap-2.5">
             <ThemeToggle />
-            <button
-              type="button"
-              onClick={() => navigate('/roles')}
+            <a
+              href="/developers"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex shrink-0 cursor-pointer items-center gap-2 rounded-md bg-primary px-4 py-2 text-xs font-medium text-on-primary transition-colors hover:bg-primary-hover"
             >
-              <span>Portal Sign In</span>
+              <span>Creators</span>
               <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
-            </button>
+            </a>
           </div>
         </div>
       </header>
@@ -69,7 +70,7 @@ function HomePage() {
             Laboratory Equipment & Inventory Management System
           </h1>
 
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-[15px]">
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-[length:var(--font-size-md)]">
             Official hardware catalogue, stock register, and borrowing workflow
             platform for students, faculty coordinators, and laboratory
             administrators at Madhav Institute of Technology & Science, Gwalior.

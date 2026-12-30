@@ -30,7 +30,7 @@ function DashboardPlaceholder({ roleId, title, summary }) {
             />
           </div>
           <div>
-            <p className="text-xs font-semibold tracking-[0.12em] text-white uppercase">
+            <p className="text-xs font-semibold tracking-wider text-white uppercase">
               MITS-LMS
             </p>
             <p className="text-xs text-muted">
@@ -57,7 +57,7 @@ function DashboardPlaceholder({ roleId, title, summary }) {
             </div>
           )}
 
-          <span className="inline-block rounded-full border border-sky-400/30 bg-primary/70 px-3 py-1 text-xs font-semibold tracking-[0.12em] text-sky-300 uppercase">
+          <span className="inline-block rounded-full border border-sky-400/30 bg-primary/70 px-3 py-1 text-xs font-semibold tracking-wider text-sky-300 uppercase">
             {roleConfig?.label} Dashboard
           </span>
 

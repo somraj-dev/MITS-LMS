@@ -76,14 +76,14 @@ export default function MostBorrowedChart({
               <XAxis
                 type="number"
                 allowDecimals={false}
-                tick={{ fontSize: 11, fill: axisColor }}
+                tick={{ fontSize: 12, fill: axisColor }}
                 stroke={gridColor}
               />
               <YAxis
                 type="category"
                 dataKey="shortName"
                 width={150}
-                tick={{ fontSize: 11, fill: axisColor }}
+                tick={{ fontSize: 12, fill: axisColor }}
                 stroke={gridColor}
               />
               <Tooltip contentStyle={tooltipStyle} />

@@ -8,7 +8,7 @@ function StatCard({ label, value, caption, icon: Icon }) {
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="text-xs font-medium text-muted">{label}</p>
-          <p className="mt-1.5 text-[28px] leading-tight font-semibold tracking-tight text-text tabular-nums">
+          <p className="mt-1.5 text-[length:var(--font-size-4xl)] leading-tight font-semibold tracking-tight text-text tabular-nums">
             {value}
           </p>
         </div>

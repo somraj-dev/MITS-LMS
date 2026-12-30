@@ -30,7 +30,7 @@ function RoleCard({ icon: Icon, label, subtitle, description, isSelected, onSele
         />
       </div>
 
-      <h2 className="mt-5 text-lg font-semibold tracking-[0.08em] text-white">
+      <h2 className="mt-5 text-lg font-semibold tracking-wide text-white">
         {label}
       </h2>
       <p className="mt-1 text-xs font-medium tracking-wider text-sky-300/90 uppercase">

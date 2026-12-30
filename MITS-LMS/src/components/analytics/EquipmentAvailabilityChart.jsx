@@ -56,12 +56,12 @@ export default function EquipmentAvailabilityChart({
               <CartesianGrid strokeDasharray="3 3" stroke={gridColor} vertical={false} />
               <XAxis
                 dataKey="category"
-                tick={{ fontSize: 11, fill: axisColor }}
+                tick={{ fontSize: 12, fill: axisColor }}
                 stroke={gridColor}
               />
               <YAxis
                 allowDecimals={false}
-                tick={{ fontSize: 11, fill: axisColor }}
+                tick={{ fontSize: 12, fill: axisColor }}
                 stroke={gridColor}
               />
               <Tooltip contentStyle={tooltipStyle} />

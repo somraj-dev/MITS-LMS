@@ -47,12 +47,12 @@ export default function BorrowingTrendsChart({
               <CartesianGrid strokeDasharray="3 3" stroke={gridColor} vertical={false} />
               <XAxis
                 dataKey="date"
-                tick={{ fontSize: 11, fill: axisColor }}
+                tick={{ fontSize: 12, fill: axisColor }}
                 stroke={gridColor}
               />
               <YAxis
                 allowDecimals={false}
-                tick={{ fontSize: 11, fill: axisColor }}
+                tick={{ fontSize: 12, fill: axisColor }}
                 stroke={gridColor}
               />
               <Tooltip contentStyle={tooltipStyle} />

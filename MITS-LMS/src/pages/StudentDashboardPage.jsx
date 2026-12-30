@@ -75,7 +75,7 @@ function StudentDashboardPage() {
           <span className="inline-block rounded bg-primary px-2 py-0.5 font-mono text-xs font-semibold text-on-primary">
             {departmentInfo.code} DEPARTMENT
           </span>
-          <h2 className="mt-1 text-base font-semibold text-text">
+          <h2 className="mt-1 text-lg font-semibold tracking-tight text-text">
             {departmentInfo.name} — Student Dashboard
           </h2>
         </div>

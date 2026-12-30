@@ -8,6 +8,7 @@ import FacultyLayout from './layouts/FacultyLayout'
 import RootLayout from './layouts/RootLayout'
 import StudentLayout from './layouts/StudentLayout'
 import AdminDashboardPage from './pages/AdminDashboardPage'
+import DevelopersPage from './pages/DevelopersPage'
 import BorrowedComponentsPage from './pages/admin/BorrowedComponentsPage'
 import BorrowingPage from './pages/admin/BorrowingPage'
 import ComponentDetailsPage from './pages/admin/ComponentDetailsPage'
@@ -35,6 +36,8 @@ function App() {
         <AdminDataProvider>
         <BrowserRouter>
           <Routes>
+            <Route path="/developers" element={<DevelopersPage />} />
+
             <Route element={<RootLayout />}>
               <Route index element={<HomePage />} />
               <Route path="roles" element={<RoleSelectionPage />} />

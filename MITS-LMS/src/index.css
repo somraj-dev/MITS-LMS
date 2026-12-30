@@ -217,20 +217,26 @@
   }
 }
 
+.erp-table-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
 .erp-table-scroll::-webkit-scrollbar {
-  height: 8px;
-  width: 8px;
+  display: none;
+  height: 0;
+  width: 0;
 }
 
-.erp-table-scroll::-webkit-scrollbar-track {
-  background: var(--theme-surface-muted);
+/* Hide horizontal scrollbar visuals globally while preserving scroll functionality */
+html,
+body,
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
-.erp-table-scroll::-webkit-scrollbar-thumb {
-  background: var(--theme-border-strong);
-  border-radius: 4px;
-}
-
-.erp-table-scroll::-webkit-scrollbar-thumb:hover {
-  background: var(--theme-muted);
+*::-webkit-scrollbar:horizontal {
+  display: none;
+  height: 0;
 }
