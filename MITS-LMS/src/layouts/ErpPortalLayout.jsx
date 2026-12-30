@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import AdminSidebar from '../components/admin/AdminSidebar'
 import AdminTopbar from '../components/admin/AdminTopbar'
+import Footer from '../components/Footer'
 
 /**
  * Shared university ERP shell for IoT Department role portals.
@@ -12,7 +13,6 @@ function ErpPortalLayout({
   portalLabel,
   roleBadgeLabel = 'ADMIN',
   roleIcon = ShieldCheck,
-  footerTag = 'MITS IoT Department ERP',
 }) {
   const [mobileOpen, setMobileOpen] = useState(false)
   const { pathname } = useLocation()
@@ -42,12 +42,7 @@ function ErpPortalLayout({
           <Outlet />
         </main>
 
-        <footer className="border-t border-border bg-surface px-6 py-3 text-xs text-muted">
-          <div className="flex flex-col items-center justify-between gap-1 sm:flex-row">
-            <span>Madhav Institute of Technology & Science, Gwalior.</span>
-            <span>{footerTag} · Department of Internet of Things</span>
-          </div>
-        </footer>
+        <Footer />
       </div>
     </div>
   )

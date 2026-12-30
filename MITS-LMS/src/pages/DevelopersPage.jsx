@@ -1,5 +1,6 @@
 import DeveloperPageHeader from '../components/developers/DeveloperPageHeader'
 import DeveloperProfile from '../components/developers/DeveloperProfile'
+import Footer from '../components/Footer'
 import { developersData } from '../data/developersData'
 
 /**
@@ -16,17 +17,7 @@ export default function DevelopersPage() {
         ))}
       </main>
 
-      <footer className="border-t border-[#343A46] bg-[#1D222D] px-5 py-6 text-center">
-        <p className="text-sm font-semibold text-[#F5F6F8]">
-          MITS-LMS — Laboratory Management System
-        </p>
-        <p className="mt-1 text-xs text-[#A3AAB8]">
-          Developed by Somraj Lodhi and Tanishk Pal
-        </p>
-        <p className="mt-0.5 text-xs text-[#A3AAB8]">
-          Madhav Institute of Technology & Science, Gwalior
-        </p>
-      </footer>
+      <Footer />
     </div>
   )
 }
