@@ -10,12 +10,15 @@ export default function DeveloperProfile({ developer }) {
       <div className="flex flex-col gap-6 md:flex-row md:items-center md:gap-10">
         {/* Left: Developer Photograph / Clean Initials Placeholder */}
         <div className="shrink-0">
-          <div className="flex h-36 w-36 items-center justify-center overflow-hidden rounded-xl border border-[#343A46] bg-[#191D26] text-3xl font-semibold text-[#A99BFF] select-none sm:h-44 sm:w-44 lg:h-48 lg:w-48">
+          <div className="flex h-36 w-36 items-center justify-center overflow-hidden rounded-full border border-[#343A46] bg-[#191D26] text-3xl font-semibold text-[#A99BFF] select-none sm:h-44 sm:w-44 lg:h-48 lg:w-48">
             {developer.avatar ? (
               <img
                 src={developer.avatar}
                 alt={developer.name}
-                className="h-full w-full object-cover"
+                className={
+                  developer.avatarClassName ??
+                  'h-full w-full object-cover object-center'
+                }
               />
             ) : (
               <span>{developer.initials}</span>

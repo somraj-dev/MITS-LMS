@@ -1,6 +1,8 @@
+import somrajPhoto from '../assets/somraj-lodhi.jpg'
+import tanishkPhoto from '../assets/tanishk-pal.jpg'
+
 /**
  * Developer profile data for the Meet the Developers page (/developers).
- * Replace `avatar`, `linkedin`, or `email` only with verified assets/URLs.
  * Unset social links are automatically hidden in the UI.
  */
 export const developersData = [
@@ -9,7 +11,8 @@ export const developersData = [
     eyebrow: 'Meet the Developer',
     name: 'Somraj Lodhi',
     initials: 'SL',
-    avatar: null,
+    avatar: somrajPhoto,
+    avatarClassName: 'h-full w-full object-cover object-center scale-[1.2]',
     role: 'AI/ML Engineer · Full Stack Developer',
     department: 'Artificial Intelligence and Machine Learning (AI & ML)',
     bio: 'Building intelligent systems and engineering digital experiences, from artificial intelligence and machine learning to scalable software platforms and institutional technology.',
@@ -25,7 +28,8 @@ export const developersData = [
     eyebrow: 'Meet the Developer',
     name: 'Tanishk Pal',
     initials: 'TP',
-    avatar: null,
+    avatar: tanishkPhoto,
+    avatarClassName: 'h-full w-full object-cover object-[center_28%]',
     role: 'IoT Engineer · Hardware & Systems Developer',
     department: 'Internet of Things (IoT)',
     bio: 'Working on connected hardware systems, IoT technologies, and practical engineering solutions that bridge physical devices with intelligent software platforms.',
